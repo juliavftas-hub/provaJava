@@ -70,8 +70,6 @@ public abstract class Robo {
                     // nesta sequência: maior número de vitórias, maior energia restante e menor código
                     if (ordenado.get(j).vitorias == ordenado.get(j + 1).vitorias) {
                         if (ordenado.get(j).energia == ordenado.get(j + 1).energia) {
-                            if (ordenado.get(j).codigo == ordenado.get(j + 1).codigo) {
-                            }
                             if (ordenado.get(j).codigo < ordenado.get(j + 1).codigo) {
                                 Robo temp = ordenado.get(j);
                                 ordenado.set(j, ordenado.get(j + 1));

@@ -216,7 +216,7 @@ public class RoboDAO {
                     conn.rollback();
                 }
             }catch(Exception erro){
-                e.addSuppressed(erro);
+                System.out.println("Erro ao desfazer");
             }
 
             ConexaoBanco.closeConnect();
