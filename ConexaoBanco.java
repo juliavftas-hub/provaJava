@@ -51,15 +51,15 @@ public class ConexaoBanco {
             System.out.println("[LOG] Encerrar conexão apresentou falhas.");
         }
     }
-
     public static void main (String[] args){
         try{
             getConnection();
             System.out.println("Conexão realizada com sucesso!");
-        }catch (Exception e) {
+        
+        closeConnect();
+
+        } catch (Exception e) {
             System.out.println(e.getMessage());
-        }finally{
-            closeConnect();
         }
     }
 }
