@@ -13,7 +13,6 @@ public class Main {
         int opt = -1;
         Scanner s = new Scanner(System.in);
 
-
         do {
             System.out.println("Campeonato de Robos");
             System.out.println("1 - Cadastrar robô");

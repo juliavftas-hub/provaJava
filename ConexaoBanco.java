@@ -8,18 +8,12 @@ import java.util.Properties;
 /* 
 1- Abrir o MYSQL Workbench e executar o script do projeto para criar e executar as tabelas do banco de dados COMBATES
 
-2- rodar o script do banco de dados COMBATES no Workbench, para criar criar o banco de dados e suas tabelas para que o projeto
-para que o projeto possa add os dados dentro do banco.
+2. Executar a classe ConexaoBanco.java para testar a conexão
 
-5. Executar a classe ConexaoBanco.java para testar a conexão
-
-6. Após confirmar que a conexão foi realizada com sucesso,
+3. Após confirmar que a conexão foi realizada com sucesso,
    executar a classe Main.java para iniciar o sistema
 
 */
-
-
-
 
 public class ConexaoBanco {
     private static Connection conn;
